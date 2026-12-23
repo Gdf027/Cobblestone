@@ -33,7 +33,7 @@ Pick one in the launcher before you start the game.
 ## Installation
 
 1. Download `Cobblestone_0.1.0.zip` from [Releases](https://github.com/Gdf027/Cobblestone/releases/latest) and unpack the whole archive.
-2. Run `Cobblestone Launcher.exe`. The exe is not signed, so Windows may show a warning: **More info → Run anyway**.
+2. Run `Cobblestone Launcher.exe`. The exe is not signed, so Windows may show a warning: **More info → Run anyway**. VirusTotal report for 0.1.0: [0 of 61 detections](https://www.virustotal.com/gui/file/cfd87d0652cdd54055577f1074675faa616c2437acce54c77bedc2141b13dbf5).
 3. Pick a mode and press **Play**. The first launch builds the map from your own CS2 and takes about 15–40 minutes. After that it takes seconds.
 
 ## Known issues
@@ -86,7 +86,7 @@ Cobblestone из Counter-Strike 2 теперь в Bodycam: смена време
 ## Установка
 
 1. Скачайте `Cobblestone_0.1.0.zip` в [Releases](https://github.com/Gdf027/Cobblestone/releases/latest) и распакуйте архив целиком.
-2. Запустите `Cobblestone Launcher.exe`. У exe нет цифровой подписи, поэтому Windows может показать предупреждение: **Подробнее → Выполнить в любом случае**.
+2. Запустите `Cobblestone Launcher.exe`. У exe нет цифровой подписи, поэтому Windows может показать предупреждение: **Подробнее → Выполнить в любом случае**. Отчёт VirusTotal для 0.1.0: [0 из 61](https://www.virustotal.com/gui/file/cfd87d0652cdd54055577f1074675faa616c2437acce54c77bedc2141b13dbf5).
 3. Выберите режим и нажмите **Играть**. В первый раз карта собирается из вашей CS2, это 15–40 минут. Дальше запуск занимает секунды.
 
 ## Известные проблемы
