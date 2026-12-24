@@ -8,6 +8,16 @@ Cobblestone from Counter-Strike 2 is now in Bodycam: changing time of day, chang
 
 [Русская версия ниже](#карта-cobblestone-для-игры-bodycam)
 
+## Screenshots
+
+<p>
+<img src="screenshots/1_gate.jpg" width="99%" alt="Castle gate">
+<img src="screenshots/2_fountain_day.jpg" width="49%" alt="Fountain, day">
+<img src="screenshots/3_fountain_evening.jpg" width="49%" alt="Fountain, evening">
+<img src="screenshots/4_night_storm.jpg" width="49%" alt="Night">
+<img src="screenshots/5_frost_weapon.jpg" width="49%" alt="Frost on the weapon">
+</p>
+
 ## Two versions of the map in one
 
 - **Original look:** the light, sky and mood of the CS2 map.
@@ -60,6 +70,16 @@ Press **Uninstall mod** in the launcher. Your regular Bodycam is not touched.
 Cobblestone из Counter-Strike 2 теперь в Bodycam: смена времени суток, смена погоды, иней на оружии и боты.
 
 **[Скачать последнюю версию](https://github.com/Gdf027/Cobblestone/releases/latest)** · Discord: https://discord.gg/aPZ8qk26Yz · Telegram: https://t.me/+8_bdcXJt0HIwMDcy
+
+## Скриншоты
+
+<p>
+<img src="screenshots/1_gate.jpg" width="99%" alt="Ворота замка">
+<img src="screenshots/2_fountain_day.jpg" width="49%" alt="Фонтан днём">
+<img src="screenshots/3_fountain_evening.jpg" width="49%" alt="Фонтан вечером">
+<img src="screenshots/4_night_storm.jpg" width="49%" alt="Ночь">
+<img src="screenshots/5_frost_weapon.jpg" width="49%" alt="Иней на оружии">
+</p>
 
 ## Две версии карты в одной
 
