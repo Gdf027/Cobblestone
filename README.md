@@ -55,7 +55,7 @@ Pick one in the launcher before you start the game.
 
 Press **Report a problem** in the launcher. It saves one file with the logs, `Cobblestone_report_….zip`, to your desktop. Nothing is sent automatically.
 
-Describe what happened and send the file **privately**: email it to **cobl.mod.support@gmail.com**, message the Telegram channel (https://t.me/+8_bdcXJt0HIwMDcy) or DM the admin of our Discord server (https://discord.gg/aPZ8qk26Yz). Please do not attach it to GitHub Issues or post it in public channels: it contains your logs and your nickname.
+Describe what happened and send the file **privately**: email it to **cobl.mod.support@gmail.com**, message the Telegram channel (https://t.me/coblmod) or DM the admin of our Discord server (https://discord.gg/aPZ8qk26Yz). Please do not attach it to GitHub Issues or post it in public channels: it contains your logs and your nickname.
 
 ## Uninstall
 
@@ -69,7 +69,7 @@ Press **Uninstall mod** in the launcher. Your regular Bodycam is not touched.
 
 Cobblestone из Counter-Strike 2 теперь в Bodycam: смена времени суток, смена погоды, иней на оружии и боты.
 
-**[Скачать последнюю версию](https://github.com/Gdf027/Cobblestone/releases/latest)** · Discord: https://discord.gg/aPZ8qk26Yz · Telegram: https://t.me/+8_bdcXJt0HIwMDcy
+**[Скачать последнюю версию](https://github.com/Gdf027/Cobblestone/releases/latest)** · Discord: https://discord.gg/aPZ8qk26Yz · Telegram: https://t.me/coblmod
 
 ## Скриншоты
 
@@ -118,7 +118,7 @@ Cobblestone из Counter-Strike 2 теперь в Bodycam: смена време
 
 Нажмите в лаунчере **Отчёт о проблеме**. На рабочем столе появится один файл с журналами, `Cobblestone_report_….zip`. Сам он никуда не отправляется.
 
-Напишите, что случилось, и пришлите файл **лично**: на почту **cobl.mod.support@gmail.com**, сообщением Telegram-каналу (https://t.me/+8_bdcXJt0HIwMDcy) или администратору нашего сервера Discord (https://discord.gg/aPZ8qk26Yz). Не прикладывайте его к GitHub Issues и не выкладывайте в общие каналы: внутри журналы и ваш никнейм.
+Напишите, что случилось, и пришлите файл **лично**: на почту **cobl.mod.support@gmail.com**, сообщением Telegram-каналу (https://t.me/coblmod) или администратору нашего сервера Discord (https://discord.gg/aPZ8qk26Yz). Не прикладывайте его к GitHub Issues и не выкладывайте в общие каналы: внутри журналы и ваш никнейм.
 
 ## Удаление
 
