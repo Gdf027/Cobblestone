@@ -45,6 +45,13 @@ Cobblestone, Nuke and Train from Counter-Strike 2 are now in Bodycam.
 - **One launcher:** finds the games, builds the maps, installs everything and updates itself. English and Russian.
 - **Your Bodycam stays as it is:** the mod lives in a separate copy of the game.
 
+## How it works
+
+- **Separate copy of the game.** The launcher makes its own copy of Bodycam next to the original and installs the mod only there. Your regular Bodycam is not changed.
+- **Anti-cheat is off in that copy only.** Easy Anti-Cheat does not allow modded files, so the copy starts without it. Your regular Bodycam keeps its anti-cheat on.
+- **The map is built on your PC.** CS2 and Bodycam use different engines, so the launcher converts the map from your own CS2 files. That is why you need CS2 installed.
+- **No Steam login.** The launcher never asks for your password. It uses the Steam app that is already running.
+
 ## Requirements
 
 - Bodycam 0.9.3 or newer and Counter-Strike 2, both in Steam on your PC
@@ -116,6 +123,13 @@ Cobblestone, Nuke и Train из Counter-Strike 2 теперь в Bodycam.
 - **Боты:** нормальные, сложные или совсем без ботов. Атакуют точки, ставят и обезвреживают бомбу, бросают гранаты, держат позиции.
 - **Один лаунчер:** сам находит игры, собирает карты, всё ставит и обновляется. Русский и английский.
 - **Обычная Bodycam не меняется:** мод живёт в отдельной копии игры.
+
+## Как это работает
+
+- **Отдельная копия игры.** Лаунчер создаёт рядом с оригиналом свою копию Bodycam и ставит мод только в неё. Обычная Bodycam не меняется.
+- **Античит выключен только в этой копии.** Easy Anti-Cheat не пропускает изменённые файлы, поэтому копия запускается без него. В обычной Bodycam античит остаётся включён.
+- **Карта собирается на вашем ПК.** У CS2 и Bodycam разные движки, поэтому лаунчер преобразует карту из ваших файлов CS2. Для этого CS2 и должна быть установлена.
+- **Вход в Steam не нужен.** Лаунчер никогда не спрашивает пароль. Он использует уже запущенный Steam.
 
 ## Что нужно
 
